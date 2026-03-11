@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "title": "Asset Management System",
+    "category": "Full Stack Development",
+    "description": "A system designed to monitor device health (Laptops, PCs) and hardware functionality.",
+    "image": "images/project-AMS.jpg",
+    "tech": ["HTML", "Node.js", "Python", "CSS"],
+    "liveLink": "https://daniel-aims.netlify.app/",
+    "githubLink": "#",
+    "results": {
+      "value1": "50+",
+      "label1": "Devices",
+      "value2": "60%",
+      "label2": "Efficiency"
+    }
+  }
+]
+
